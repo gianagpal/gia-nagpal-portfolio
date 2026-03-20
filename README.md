@@ -40,26 +40,6 @@ frontend/
 └── package.json
 ```
 
-## How to Customize
-
-### 1. Add Your Photo
-In `src/components/Hero.jsx`, replace the SVG avatar with:
-```jsx
-<img src="/your-photo.jpg" alt="Gia Nagpal" className="w-full h-full object-cover" />
-```
-Put your photo in the `public/` folder.
-
-### 2. Edit Your Content
-- **Name & Bio**: `Hero.jsx` — change the text in the component
-- **About story**: `About.jsx` — update the paragraphs
-- **Skills**: `Skills.jsx` — edit the `SKILL_CATEGORIES` array
-- **Projects**: `Projects.jsx` — edit the `PROJECTS` array
-- **Contact info**: `Contact.jsx` — update email, phone, location
-- **Social links**: Search for `href: '#'` in each file and replace with your real URLs
-
-### 3. Change Colors
-In `tailwind.config.js` → `colors` → `blue-brand: '#2738F5'`
-
 ## Tech Stack
 - React 19
 - Tailwind CSS 3
