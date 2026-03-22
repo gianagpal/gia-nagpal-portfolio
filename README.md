@@ -1,6 +1,5 @@
 # Gia Nagpal — Personal Portfolio
 
-A premium dark-themed personal portfolio built with React + Tailwind CSS.
 
 ## Quick Start (Local Development)
 
