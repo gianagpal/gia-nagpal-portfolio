@@ -5,9 +5,9 @@ import { useInView } from '../hooks/useInView';
 // ─── Stats grid ────────────────────────────────────────────────────────────────
 const STATS = [
   { value: '3rd', label: 'Year of College', icon: GraduationCap },
-  { value: '3+', label: 'Projects Built', icon: Code2 },
-  { value: '10+', label: 'Technologies', icon: Heart },
-  { value: '2+', label: 'Years of Coding', icon: Code2 },
+  { value: '10+', label: 'Projects Built', icon: Code2 },
+  { value: '15+', label: 'Technologies', icon: Heart },
+  { value: '3+', label: 'Years of Coding', icon: Code2 },
 ];
 
 // ─── About Component ───────────────────────────────────────────────────────────
@@ -78,8 +78,8 @@ const About = () => {
               <div className="font-mono text-sm space-y-1 leading-relaxed">
                 <p><span className="text-blue-400">const</span> <span className="text-emerald-400">gia</span> <span className="text-slate-400">= {'{'}</span></p>
                 <p className="pl-4"><span className="text-slate-300">name:</span> <span className="text-yellow-300">"Gia Nagpal"</span><span className="text-slate-400">,</span></p>
-                <p className="pl-4"><span className="text-slate-300">role:</span> <span className="text-yellow-300">"CS Student"</span><span className="text-slate-400">,</span></p>
-                <p className="pl-4"><span className="text-slate-300">passion:</span> <span className="text-yellow-300">"Full Stack dev"</span><span className="text-slate-400">,</span></p>
+                <p className="pl-4"><span className="text-slate-300">role:</span> <span className="text-yellow-300">"Full-Stack Developer"</span><span className="text-slate-400">,</span></p>
+                <p className="pl-4"><span className="text-slate-300">focus:</span> <span className="text-yellow-300">"Problem Solving"</span><span className="text-slate-400">,</span></p>
                 <p className="pl-4"><span className="text-slate-300">available:</span> <span className="text-blue-brand-light">true</span><span className="text-slate-400">,</span></p>
                 <p><span className="text-slate-400">{'}'}</span><span className="text-slate-400">;</span></p>
               </div>
@@ -96,14 +96,17 @@ const About = () => {
                 Hi there! I'm <span className="text-blue-brand">Gia Nagpal</span>
               </h3>
               <p className="text-slate-400 leading-relaxed font-dm-sans">
-                I'm a 3rd-year Computer Science student with a deep passion for frontend
-                development and user experience design. I believe that great software
-                isn't just functional — it should feel intuitive and look beautiful.
+                I'm a 3rd-year Computer Programming and Analysis student with a strong
+                interest in full-stack development and creating user-focused applications.
+                My journey in tech has been driven by curiosity, continuous learning, and
+                a passion for solving real-world problems through code.
               </p>
+
               <p className="text-slate-400 leading-relaxed font-dm-sans">
-                When I'm not writing code, I'm exploring design trends, working on
-                personal projects, or learning the latest technologies. I'm constantly
-                pushing myself to build things that make a real impact.
+                I enjoy building projects that combine functionality with thoughtful design,
+                whether it's developing mobile applications, web platforms, or interactive
+                user experiences. I'm always exploring new technologies and pushing myself
+                to grow as a developer.
               </p>
             </div>
 
@@ -127,7 +130,7 @@ const About = () => {
             <div>
               <p className="text-sm text-slate-500 font-dm-sans mb-3 uppercase tracking-wider">Interests</p>
               <div className="flex flex-wrap gap-2">
-                {['React.js', 'UI/UX Design', 'TypeScript', 'Node.js', 'Open Source'].map((tag) => (
+                {['React.js', 'React Native', 'Node.js', 'MySQL', 'Swift'].map((tag) => (
                   <span
                     key={tag}
                     className="px-3 py-1.5 text-xs font-dm-sans text-blue-brand-light rounded-lg bg-blue-950/50 border border-blue-800/30 hover:border-blue-brand/50 transition-colors duration-200 cursor-default"
@@ -138,15 +141,7 @@ const About = () => {
               </div>
             </div>
 
-            {/* Download CV */}
-            <a
-              href="#"
-              data-testid="about-download-cv"
-              className="inline-flex items-center gap-2 px-7 py-3 bg-blue-brand hover:bg-blue-brand-light text-white font-semibold font-dm-sans text-sm rounded-xl btn-blue-glow transition-colors duration-200"
-            >
-              <Download size={15} />
-              Download CV
-            </a>
+          
           </div>
         </div>
       </div>

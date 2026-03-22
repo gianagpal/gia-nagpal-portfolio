@@ -1,8 +1,14 @@
 import React, { useState, useEffect } from 'react';
 import { Twitter, Facebook, Linkedin, Github, ArrowDown, Download, ExternalLink } from 'lucide-react';
+import profilePhoto from '../assets/Profilephoto.jpeg';
 
 // ─── Typewriter effect for rotating roles ─────────────────────────────────────
-const ROLES = ['Frontend Developer', 'CS Student', 'UI/UX Enthusiast', 'Problem Solver'];
+const ROLES = [
+  'Full-Stack Developer',
+  'Problem Solver',
+  'Computer Programming Student',
+  'Builder of Real-World Solutions'
+];
 
 const Typewriter = () => {
   const [text, setText] = useState('');
@@ -43,7 +49,7 @@ const Typewriter = () => {
 
 // ─── Social links ──────────────────────────────────────────────────────────────
 const SOCIAL = [
-  { Icon: Linkedin, href: 'www.linkedin.com/in/gia-nagpal', label: 'LinkedIn' },
+  { Icon: Linkedin, href: 'https://www.linkedin.com/in/gia-nagpal', label: 'LinkedIn' },
   { Icon: Github, href: 'https://github.com/gianagpal', label: 'GitHub' },
 ];
 
@@ -114,12 +120,17 @@ const Hero = () => {
 
             {/* Bio */}
             <p
-              className={`text-slate-400 leading-relaxed max-w-md font-dm-sans ${anim('delay-300')}`}
-              data-testid="hero-bio"
-            >
-              A passionate 3rd-year Computer Science student with a love for building
-              clean, interactive web experiences. I turn ideas into digital solutions
-              with code, creativity, and a lot of late-night caffeine.
+            className={`text-slate-400 leading-relaxed max-w-xl font-dm-sans ${anim('delay-300')}`}
+            data-testid="hero-bio"
+>
+  I’m a 3rd-year Computer Programming and Analysis student passionate about
+  building meaningful digital solutions. My journey as a developer has been shaped
+  by curiosity, continuous learning, and a desire to solve real-world problems
+  through thoughtful design and code.
+</p>
+
+            <p className={`text-blue-300/90 font-dm-sans text-sm sm:text-base ${anim('delay-350')}`}>
+  I don’t just build projects — I build solutions that aim to make an impact.
             </p>
 
             {/* Social icons */}
@@ -152,10 +163,10 @@ const Hero = () => {
                 data-testid="hero-about-btn"
                 className="px-7 py-3 bg-blue-brand hover:bg-blue-brand-light text-white font-semibold font-dm-sans text-sm rounded-xl btn-blue-glow transition-colors duration-200"
               >
-                More About Me
+                Explore My Journey
               </button>
               <a
-                href="#"
+                href="/documents/Gia_Nagpal_resume.pdf"
                 data-testid="hero-download-btn"
                 className="px-7 py-3 border border-slate-600 hover:border-blue-brand/60 text-slate-300 hover:text-white font-semibold font-dm-sans text-sm rounded-xl flex items-center gap-2 transition-colors duration-200"
               >
@@ -166,66 +177,42 @@ const Hero = () => {
           </div>
 
           {/* ── RIGHT: Profile avatar ──────────────────────────────────── */}
-          <div
-            className={`flex justify-center lg:justify-end order-1 lg:order-2 transition-all duration-1000 delay-200 ${visible ? 'opacity-100 scale-100' : 'opacity-0 scale-95'}`}
-          >
-            <div className="relative">
-              {/* Deep glow behind avatar */}
-              <div
-                className="absolute -inset-10 rounded-full blur-3xl opacity-20 pointer-events-none"
-                style={{ background: 'radial-gradient(circle, #2738F5 0%, transparent 70%)' }}
-              />
-
-              {/* Avatar container */}
-              <div className="relative w-64 h-64 sm:w-72 sm:h-72 md:w-80 md:h-80 lg:w-[340px] lg:h-[340px] group">
-
-                {/* Spinning conic gradient ring */}
-                <div
-                  className="absolute inset-0 rounded-full animate-spin-slow"
-                  style={{
-                    padding: '3px',
-                    background: 'conic-gradient(from 0deg, #2738F5, #06b6d4, #ec4899, #5b6bf7, #2738F5)',
-                    borderRadius: '50%',
-                  }}
-                >
-                  <div className="w-full h-full rounded-full bg-navy" />
-                </div>
-
-                {/* Inner static ring */}
-                <div
-                  className="absolute inset-[5px] rounded-full"
-                  style={{ border: '1px solid rgba(39,56,245,0.2)' }}
+          <div className={`relative flex justify-center items-center ${anim('delay-500')}`}>
+          <div className="relative w-72 h-72 sm:w-80 sm:h-80 md:w-[26rem] md:h-[26rem]">
+            
+            {/* Outer glow ring */}
+            <div className="absolute inset-0 rounded-full bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 p-[3px] shadow-[0_0_40px_rgba(59,130,246,0.25)]">
+              
+              {/* Inner photo container */}
+              <div className="relative w-full h-full rounded-full bg-[#020617] overflow-hidden">
+                
+                {/* Profile photo */}
+                <img
+                  src={profilePhoto}
+                  alt="Gia Nagpal"
+                  className="w-full h-full object-cover scale-105 hover:scale-110 transition-transform duration-500"
                 />
 
-                
-
-                {/* Photo placeholder hint - remove once you add your photo */}
-                <div className="absolute bottom-3 left-1/2 -translate-x-1/2 opacity-0 group-hover:opacity-100 transition-opacity duration-200 bg-slate-800/90 border border-slate-700/50 backdrop-blur-sm text-xs text-slate-400 px-2 py-1 rounded-lg whitespace-nowrap font-dm-sans pointer-events-none">
-                  <img src="frontend\src\assets\img\Profilephoto.jpeg" alt="My photot"></img>
-                </div>
-              </div>
-
-              {/* Floating badge: top-right */}
-              <div
-                className="absolute -top-3 -right-5 glass-card rounded-2xl px-3.5 py-2.5 animate-float shadow-lg"
-                data-testid="hero-badge-cs"
-                style={{ animationDelay: '0s' }}
-              >
-                <p className="text-xs text-slate-500 font-dm-sans leading-none mb-0.5">Currently</p>
-                <p className="text-sm font-semibold text-white font-outfit">3rd Year CS</p>
-              </div>
-
-              {/* Floating badge: bottom-left */}
-              <div
-                className="absolute -bottom-3 -left-5 glass-card rounded-2xl px-3.5 py-2.5 animate-float shadow-lg"
-                data-testid="hero-badge-projects"
-                style={{ animationDelay: '1.5s' }}
-              >
-                <p className="text-xs text-slate-500 font-dm-sans leading-none mb-0.5">Projects</p>
-                <p className="text-sm font-semibold font-outfit" style={{ color: '#2738F5' }}>3+ Built</p>
+                {/* Dark overlay for better blending */}
+                <div className="absolute inset-0 bg-black/10"></div>
               </div>
             </div>
+
+            {/* Top badge */}
+            <div className="absolute top-4 -right-6 sm:right-0 bg-slate-900/90 border border-slate-700 text-white px-4 py-3 rounded-2xl shadow-lg backdrop-blur-md">
+              <p className="text-slate-400 text-sm">Currently</p>
+              <p className="font-semibold text-lg">3rd Year CPA</p>
+            </div>
+
+            {/* Bottom-left badge */}
+            <div className="absolute bottom-6 -left-4 sm:left-0 bg-slate-900/90 border border-slate-700 text-white px-4 py-3 rounded-2xl shadow-lg backdrop-blur-md">
+              <p className="text-slate-400 text-sm">Projects</p>
+              <p className="font-semibold text-lg text-blue-400">10+ Built</p>
+            </div>
+
+          
           </div>
+        </div>
         </div>
 
         {/* Scroll indicator */}

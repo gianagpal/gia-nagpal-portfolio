@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import { ExternalLink, Github, Code2 } from 'lucide-react';
 import { useInView } from '../hooks/useInView';
+import dashboard from '../assets/dashboard.png';
+import financialimg from '../assets/financialimg.png';
 
 // ─── Projects Data ─────────────────────────────────────────────────────────────
 // Replace placeholder images and links with your actual projects later
@@ -48,8 +50,46 @@ const PROJECTS = [
   github: '#',
   live: '#',
   accent: '#F59E0B',
+},
+{
+  id: 5,
+  title: 'HR Management & Payroll System',
+  description:
+  'Developed a JavaFX-based desktop application for HR management and payroll processing. The system allows efficient management of employee records and automates payroll calculations, showcasing object-oriented design, data handling, and user-friendly interface development.',
+  tags: ['Java', 'JavaFX', 'OOP', 'Desktop App', 'Payroll System'],
+  image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?crop=entropy&cs=srgb&fm=jpg&q=85&w=800',
+  github: '#',
+  live: '#',
+  accent: '#8B5CF6',
 }
 ];
+
+const CAPSTONE = {
+  title: 'Pebble - Capstone Project',
+  subtitle: 'Elderly Care Coordination Platform',
+
+  summary:
+    'Pebble is a full-stack elderly care coordination platform designed to connect seniors, caregivers, and family members in one place. It focuses on improving communication, task management, medication tracking, and emergency support through an intuitive and accessible interface.',
+
+  vision:
+    'To build a reliable and user-friendly platform that simplifies elderly care coordination while improving safety, communication, and overall quality of care.',
+
+  requirements: [
+    'User authentication and role-based access',
+    'Care group creation and member management',
+    'Medication and task tracking system',
+    'Emergency SOS alerts and notifications',
+    'Accessible and user-friendly design',
+  ],
+
+  status:
+    'Currently in development (~80% complete), with core features such as onboarding, dashboards, reminders, and financial tracking implemented and being refined.',
+
+  implementation:
+    'Built using React Native (Expo) for the frontend and Node.js, Express, and MongoDB for the backend. The system uses JWT authentication and follows a modular, scalable architecture.',
+
+  tech: ['React Native', 'Expo', 'Node.js', 'Express', 'MongoDB', 'JWT'],
+};
 
 // ─── Project Card ──────────────────────────────────────────────────────────────
 const ProjectCard = ({ project, delay, visible }) => {
@@ -168,6 +208,132 @@ const ProjectCard = ({ project, delay, visible }) => {
   );
 };
 
+
+const CapstoneSection = ({ visible }) => {
+  return (
+    <div
+      className={`mt-20 transition-all duration-700 delay-300 ${
+        visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
+      }`}
+    >
+      <div className="glass-card rounded-3xl border border-blue-900/20 overflow-hidden">
+        {/* Header */}
+        <div className="relative p-8 sm:p-10 border-b border-slate-800/60">
+          <div
+            className="absolute inset-0 opacity-10 pointer-events-none"
+            style={{ background: 'radial-gradient(circle at top right, #2738F5, transparent 55%)' }}
+          />
+          <div className="relative">
+            <p className="text-sm font-dm-sans text-blue-brand tracking-[0.2em] uppercase mb-3">
+              Featured Academic Work
+            </p>
+            <div className="flex flex-wrap items-center gap-3 mb-3">
+              <h3 className="text-3xl sm:text-4xl font-outfit font-bold text-white">
+                {CAPSTONE.title}
+              </h3>
+              <span className="px-3 py-1 text-xs font-semibold rounded-full bg-gradient-to-r from-purple-600 to-blue-600 text-white">
+                Capstone
+              </span>
+            </div>
+            <p className="text-slate-400 font-dm-sans leading-relaxed max-w-3xl">
+              {CAPSTONE.subtitle}
+            </p>
+          </div>
+        </div>
+
+        {/* Content */}
+        <div className="p-8 sm:p-10 grid lg:grid-cols-2 gap-8">
+          <div className="space-y-6">
+            <div>
+              <h4 className="text-white font-semibold font-outfit text-xl mb-2">Project Summary</h4>
+              <p className="text-slate-400 font-dm-sans leading-relaxed">
+                {CAPSTONE.summary}
+              </p>
+            </div>
+
+            <div>
+              <h4 className="text-white font-semibold font-outfit text-xl mb-2">Project Vision</h4>
+              <p className="text-slate-400 font-dm-sans leading-relaxed">
+                {CAPSTONE.vision}
+              </p>
+            </div>
+
+            <div>
+              <h4 className="text-white font-semibold font-outfit text-xl mb-2">
+                Project / Business Requirements
+              </h4>
+              <ul className="space-y-2">
+                {CAPSTONE.requirements.map((item) => (
+                  <li key={item} className="text-slate-400 font-dm-sans flex gap-3">
+                    <span className="mt-2 w-1.5 h-1.5 rounded-full bg-blue-brand shrink-0" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            
+          </div>
+
+          <div className="space-y-6">
+            
+
+            <div>
+              <h4 className="text-white font-semibold font-outfit text-xl mb-2">Status Report</h4>
+              <p className="text-slate-400 font-dm-sans leading-relaxed">
+                {CAPSTONE.status}
+              </p>
+            </div>
+
+            <div>
+              <h4 className="text-white font-semibold font-outfit text-xl mb-2">
+                System Implementation
+              </h4>
+              <p className="text-slate-400 font-dm-sans leading-relaxed mb-4">
+                {CAPSTONE.implementation}
+              </p>
+
+              <div className="flex flex-wrap gap-2">
+                {CAPSTONE.tech.map((tag) => (
+                  <span
+                    key={tag}
+                    className="px-3 py-1.5 text-xs font-dm-sans rounded-lg text-blue-brand-light bg-blue-950/40 border border-blue-800/30"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Mockup placeholder */}
+        <div className="grid sm:grid-cols-2 gap-6 items-center justify-center">
+  
+        {/* Image 1 */}
+        <div className="w-full max-w-[260px] mx-auto h-[520px] overflow-hidden rounded-2xl border border-slate-700">
+          <img
+            src={dashboard}
+            alt="Pebble screen 1"
+            className="w-full h-full object-cover"
+          />
+        </div>
+
+        {/* Image 2 */}
+        <div className="w-full max-w-[260px] mx-auto h-[520px] overflow-hidden rounded-2xl border border-slate-700">
+          <img
+            src={financialimg}
+            alt="Pebble screen 2"
+            className="w-full h-full object-cover"
+          />
+        </div>
+
+      </div>
+      </div>
+    </div>
+  );
+};
+
 // ─── Projects Component ────────────────────────────────────────────────────────
 const Projects = () => {
   const [ref, visible] = useInView(0.1);
@@ -189,12 +355,13 @@ const Projects = () => {
         {/* Section heading */}
         <div className="text-center mb-16">
           <p className="text-sm font-dm-sans text-blue-brand tracking-[0.2em] uppercase mb-3">What I've built</p>
-          <h2 className="text-4xl sm:text-5xl font-outfit font-bold text-white">My Projects</h2>
+          <h2 className="text-4xl sm:text-5xl font-outfit font-bold text-white">My Projects & Capstone</h2>
           <div className="mt-4 mx-auto w-16 h-1 rounded-full bg-blue-brand" />
         </div>
 
+        <div ref={ref}>
         {/* Projects grid */}
-        <div ref={ref} className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {PROJECTS.map((project, i) => (
             <ProjectCard
               key={project.id}
@@ -204,6 +371,10 @@ const Projects = () => {
             />
           ))}
         </div>
+
+  {/* Capstone Section */}
+  <CapstoneSection visible={visible} />
+</div>
 
         {/* View more CTA */}
         <div className={`text-center mt-12 transition-all duration-700 delay-500 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}>
