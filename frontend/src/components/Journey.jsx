@@ -170,35 +170,8 @@ const Journey = () => {
           </div>
         </div>
 
-        {/* Philosophy */}
-        <div
-          ref={philosophyRef}
-          className={`mt-20 transition-all duration-700 ${
-            philosophyVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
-          }`}
-        >
-          <div className="glass-card rounded-3xl p-8 sm:p-10 border-slate-800/60 max-w-4xl mx-auto text-center relative overflow-hidden">
-            <div
-              className="absolute inset-x-0 top-0 h-px opacity-40"
-              style={{
-                background: 'linear-gradient(to right, transparent, #2738F5, transparent)',
-              }}
-            />
-
-            <p className="text-sm font-dm-sans text-blue-brand tracking-[0.2em] uppercase mb-4">
-              My Approach to Development
-            </p>
-
-            <p className="text-slate-300 leading-relaxed font-dm-sans text-base sm:text-lg">
-              I believe that technology should go beyond functionality and create
-              meaningful experiences. As a developer, I aim to build solutions that
-              are intuitive, accessible, and impactful. My journey has taught me that
-              growth comes from curiosity, persistence, and continuous learning, and I
-              strive to apply these values in every project I build as I continue to
-              evolve into a well-rounded software developer.
-            </p>
-          </div>
-        </div>
+        
+        
       </div>
     </section>
   );

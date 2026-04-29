@@ -6,15 +6,15 @@ const DOCUMENTS = [
   {
     title: 'Resume',
     description: 'Download my current resume with technical skills, projects, and experience.',
-    href: '/documents/Gia_Nagpal_resume.pdf',
+    href: '/documents/Gia_Nagpal_Tech_Resume.pdf',
     icon: FileText,
   },
-  {
-    title: 'Cover Letter',
-    description: 'A sample cover letter tailored for software development and internship roles.',
-    href: '/documents/Gia_Nagpal_coverletter.pdf',
-    icon: ScrollText,
-  },
+  // {
+  //   title: 'Cover Letter',
+  //   description: 'A sample cover letter tailored for software development and internship roles.',
+  //   href: '/documents/Gia_Nagpal_coverletter.pdf',
+  //   icon: ScrollText,
+  // },
   {
     title: 'Transcript',
     description: 'View my academic transcript and coursework progress.',

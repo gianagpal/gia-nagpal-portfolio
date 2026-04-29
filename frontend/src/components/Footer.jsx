@@ -2,8 +2,8 @@ import React from 'react';
 import { Heart, Twitter, Facebook, Linkedin, Github, ArrowUp } from 'lucide-react';
 
 const SOCIAL = [
-  { Icon: Linkedin, href: '#', label: 'LinkedIn' },
-  { Icon: Github, href: '#', label: 'GitHub' },
+  { Icon: Linkedin, href: 'https://www.linkedin.com/in/gia-nagpal', label: 'LinkedIn' },
+  { Icon: Github, href: 'https://github.com/gianagpal', label: 'GitHub' },
 ];
 
 const NAV_LINKS = [
