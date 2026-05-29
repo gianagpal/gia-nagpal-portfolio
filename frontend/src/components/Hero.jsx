@@ -123,7 +123,7 @@ const Hero = () => {
             className={`text-slate-400 leading-relaxed max-w-xl font-dm-sans ${anim('delay-300')}`}
             data-testid="hero-bio"
 >
-  I’m a 3rd-year Computer Programming and Analysis student passionate about
+  I’m a Computer Programming and Analysis graduate passionate about
   building meaningful digital solutions. My journey as a developer has been shaped
   by curiosity, continuous learning, and a desire to solve real-world problems
   through thoughtful design and code.
@@ -201,7 +201,7 @@ const Hero = () => {
             {/* Top badge */}
             <div className="absolute top-4 -right-6 sm:right-0 bg-slate-900/90 border border-slate-700 text-white px-4 py-3 rounded-2xl shadow-lg backdrop-blur-md">
               <p className="text-slate-400 text-sm">Currently</p>
-              <p className="font-semibold text-lg">3rd Year CPA</p>
+              <p className="font-semibold text-lg">CPA Graduate</p>
             </div>
 
             {/* Bottom-left badge */}

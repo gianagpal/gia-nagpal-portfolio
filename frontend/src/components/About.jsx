@@ -96,7 +96,7 @@ const About = () => {
                 Hi there! I'm <span className="text-blue-brand">Gia Nagpal</span>
               </h3>
               <p className="text-slate-400 leading-relaxed font-dm-sans">
-                I'm a 3rd-year Computer Programming and Analysis student with a strong
+                I'm a Computer Programming and Analysis graduate with a strong
                 interest in full-stack development and creating user-focused applications.
                 My journey in tech has been driven by curiosity, continuous learning, and
                 a passion for solving real-world problems through code.
@@ -114,7 +114,7 @@ const About = () => {
             <div className="space-y-3">
               <div className="flex items-center gap-3 text-slate-300 font-dm-sans">
                 <GraduationCap size={18} className="text-blue-brand shrink-0" />
-                <span className="text-sm">Computer Programming and Analysis — 3rd Year</span>
+                <span className="text-sm">Computer Programming and Analysis</span>
               </div>
               <div className="flex items-center gap-3 text-slate-300 font-dm-sans">
                 <MapPin size={18} className="text-blue-brand shrink-0" />
