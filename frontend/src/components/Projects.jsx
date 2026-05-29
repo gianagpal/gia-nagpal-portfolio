@@ -13,7 +13,7 @@ const PROJECTS = [
     'Pebble is a full-stack elderly care coordination platform designed to connect seniors, caregivers, and family members in one place. It features real-time health check-ins, task and medication tracking, emergency alerts (SOS), and collaborative care group management. Built with a modern, scalable architecture to ensure accessibility, reliability, and ease of use for all users.',
   tags: ['React Native', 'Node.js', 'MongoDB', 'Express', 'Expo', 'JWT'],
   image: 'https://images.unsplash.com/photo-1584515933487-779824d29309?crop=entropy&cs=srgb&fm=jpg&q=85&w=800',
-  github: '#',
+  github: 'https://github.com/whatnirja/pebble',
   live: '#',
   accent: '#2738F5',
 },
@@ -166,7 +166,7 @@ const ProjectCard = ({ project, delay, visible }) => {
             <Github size={14} />
             Source Code
           </a>
-          <a
+          {/* <a
             href={project.live}
             target="_blank"
             rel="noopener noreferrer"
@@ -175,7 +175,7 @@ const ProjectCard = ({ project, delay, visible }) => {
           >
             <ExternalLink size={14} />
             Live Demo
-          </a>
+          </a> */}
         </div>
       </div>
     </div>
