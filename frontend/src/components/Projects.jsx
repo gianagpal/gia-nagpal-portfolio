@@ -14,7 +14,7 @@ const PROJECTS = [
   tags: ['React Native', 'Node.js', 'MongoDB', 'Express', 'Expo', 'JWT'],
   image: 'https://images.unsplash.com/photo-1584515933487-779824d29309?crop=entropy&cs=srgb&fm=jpg&q=85&w=800',
   github: 'https://github.com/whatnirja/pebble',
-  live: '#',
+  live: 'https://www.youtube.com/watch?v=zmEs4p2W5Yw',
   accent: '#2738F5',
 },
   {
@@ -24,8 +24,8 @@ const PROJECTS = [
     'HuntQuest is an Android-based scavenger hunt application that transforms real-world locations into interactive challenges. Using GPS and Google Maps integration, users can explore, unlock location-based tasks, and track progress in real time. The app features dynamic quests, reward systems, and an engaging gamified experience.',
   tags: ['Kotlin', 'Android', 'Google Maps API', 'Jetpack Compose', 'Room DB'],
   image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?crop=entropy&cs=srgb&fm=jpg&q=85&w=800',
-  github: '#',
-  live: '#',
+  github: 'https://github.com/rishamsandhuu/comp3074-project',
+  live: 'https://www.youtube.com/watch?v=_rISidrS4aY',
   accent: '#10B981',
 },
   {
@@ -35,8 +35,8 @@ const PROJECTS = [
     'Storm Predictor is an iOS application that analyzes real-time weather data to predict storm risks and provide users with a simplified risk index. Designed for safety and awareness, the app delivers alerts, visual forecasts, and location-based insights to help users prepare for extreme weather conditions.',
   tags: ['Swift', 'SwiftUI', 'iOS', 'Weather API', 'Core Location'],
   image: 'https://images.unsplash.com/photo-1500673922987-e212871fec22?crop=entropy&cs=srgb&fm=jpg&q=85&w=800',
-  github: '#',
-  live: '#',
+  github: 'https://github.com/whatnirja/G30-project',
+  live: 'https://www.youtube.com/watch?v=1EeTY3xlOO4',
   accent: '#5C6BC0',
 },
 {
@@ -46,7 +46,7 @@ const PROJECTS = [
     'A modern web-based implementation of the classic Gomoku (Five-in-a-Row) strategy game, built with React for an interactive and responsive user experience. The game features real-time gameplay, win detection algorithms, and optional AI opponent logic, demonstrating strong problem-solving and algorithmic design skills.',
   tags: ['React', 'JavaScript', 'Game Logic', 'Algorithms', 'CSS'],
   image: 'https://images.unsplash.com/photo-1611996575749-79a3a250f948?crop=entropy&cs=srgb&fm=jpg&q=85&w=800',
-  github: '#',
+  github: 'https://github.com/rishamsandhuu/gomuko',
   live: '#',
   accent: '#F59E0B',
 },
@@ -166,7 +166,7 @@ const ProjectCard = ({ project, delay, visible }) => {
             <Github size={14} />
             Source Code
           </a>
-          {/* <a
+          { <a
             href={project.live}
             target="_blank"
             rel="noopener noreferrer"
@@ -174,8 +174,8 @@ const ProjectCard = ({ project, delay, visible }) => {
             style={{ color: project.accent }}
           >
             <ExternalLink size={14} />
-            Live Demo
-          </a> */}
+            Watch Demo
+          </a> }
         </div>
       </div>
     </div>

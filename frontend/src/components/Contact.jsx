@@ -9,7 +9,7 @@ const CONTACT_INFO = [
 ];
 
 const SOCIAL = [
-  { Icon: Linkedin, href: 'www.linkedin.com/in/gia-nagpal', label: 'LinkedIn' },
+  { Icon: Linkedin, href: 'https://www.linkedin.com/in/gia-nagpal', label: 'LinkedIn' },
   { Icon: Github, href: 'https://github.com/gianagpal', label: 'GitHub' },
 ];
 
